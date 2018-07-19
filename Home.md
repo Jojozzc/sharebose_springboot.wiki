@@ -5,5 +5,5 @@ Welcome to the sharebose wiki!
 3. 消息的查看
 
 展望:
-    ###内容方面：未来会增加kindle电子书自动推送和分享功能，敬请期待。
-    ###技术方面：增加Mycat分片功能以及使用DUBBO协议
+    ### 内容方面：未来会增加kindle电子书自动推送和分享功能，敬请期待。
+    ### 技术方面：增加Mycat分片功能以及使用DUBBO协议
